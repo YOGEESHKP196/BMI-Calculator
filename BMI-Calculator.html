@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="BMI-Calculator.css">
+</head>
+<body>
+    <div class="main" id="main">
+        <div class="head" id="head">
+            <h2>BMI Calculator</h2>
+        </div>
+        
+        <div class="body" id="body">
+            
+            <div class="bodychild">
+                <label for="input-w" id="output-w">40kg</label>
+            <input type="range" name="input-w" class="input-r" id="input-w" min="40" max="200" step="1"></div>
+            
+            <div class="bodychild">
+                <label for="input-h" id="output-h">40cm</label>
+            <input type="range" name="input-h" class="input-r" id="input-h" min="40" max="200" step="1">
+            </div>
+</div>
+        <div class="result" id="result">
+        <button id="rstBtn">BMI:0</button>
+        </div>
+    </div>
+</body>
+<script src="BMI-Calculator.js"></script>
+</html>
